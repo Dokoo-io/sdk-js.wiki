@@ -4,8 +4,8 @@
 
 ## Class Feed
 
-### get(): Promise<FeedResult>
+`get(): Promise<FeedResult>`
 
-### getEntity(entityId: string): Promise<FeedEntityResult>
+`getEntity(entityId: string): Promise<FeedEntityResult>`
 
-### search(request: FeedRequest): Promise<FeedResult>
+`### search(request: FeedRequest): Promise<FeedResult>`
