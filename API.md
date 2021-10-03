@@ -1,6 +1,6 @@
 ## Class Client
 
-### getFeed (id: string): Feed
+`getFeed (id: string): Feed`
 
 ## Class Feed
 
