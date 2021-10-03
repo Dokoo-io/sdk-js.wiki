@@ -1,5 +1,3 @@
-# API
-
 ## Class Client
 
 ### getFeed (id: string): Feed
