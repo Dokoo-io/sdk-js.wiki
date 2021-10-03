@@ -1,8 +1,8 @@
-## Class Client
+## Class `Client`
 
 `getFeed (id: string): Feed`
 
-## Class Feed
+## Class `Feed`
 
 `get(): Promise<FeedResult>`
 
