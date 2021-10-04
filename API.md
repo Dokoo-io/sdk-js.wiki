@@ -1,4 +1,8 @@
-## Class `Client`
+## Class `Feeds`
+
+**feeds: Feeds**
+
+## Class `Feeds`
 
 **getFeed (id: string): [Feed](https://github.com/Dokoo-io/sdk-js/wiki/API#class-feed)**
 
